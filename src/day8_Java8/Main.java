@@ -53,6 +53,10 @@ using anonumous class
         System.out.println(sumInter.sum(4,6));
         System.out.println(sumInter.sum(7,11));
 
+
+
+
+
         LengthInter l1=(str)->str.length();
         System.out.println(l1.getLength("HelloWorld"));
         System.out.println(l1.getLength("JavaProgramming"));
